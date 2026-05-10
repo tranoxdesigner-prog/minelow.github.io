@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  background-color: #050505;
+  color: #ffffff;
+  min-height: 100%;
+}
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(217, 70, 239, 0.45);
+  color: #fff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d946ef, #8b5cf6);
+  border-radius: 9999px;
+}
+
+/* Pixel / minecraft-y display font helper */
+.font-display {
+  font-family: "Outfit", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Animated conic ring used in hero */
+.conic-ring {
+  background: conic-gradient(
+    from 0deg,
+    rgba(217, 70, 239, 0) 0%,
+    rgba(217, 70, 239, 0.85) 25%,
+    rgba(139, 92, 246, 0.85) 50%,
+    rgba(236, 72, 153, 0.85) 75%,
+    rgba(217, 70, 239, 0) 100%
+  );
+  filter: blur(40px);
+}
+
+/* Subtle grid overlay */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(217, 70, 239, 0.15) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Shine animation utility for IP chip */
+.shine {
+  position: relative;
+  overflow: hidden;
+}
+.shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.18) 50%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.8s ease;
+}
+.shine:hover::after {
+  transform: translateX(100%);
+}
+
+/* Glow border helper */
+.glow-border {
+  position: relative;
+}
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(217,70,239,0.6), rgba(139,92,246,0.2), rgba(236,72,153,0.5));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
