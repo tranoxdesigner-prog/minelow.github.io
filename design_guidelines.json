@@ -1,0 +1,92 @@
+{
+  "theme": "dark",
+  "archetype": "7 (Electric & Neon / High-End Gaming)",
+  "colors": {
+    "background": "#050505",
+    "surface": "#121214",
+    "surface_hover": "#18181b",
+    "primary": "#d946ef",
+    "primary_hover": "#c026d3",
+    "secondary": "#8b5cf6",
+    "secondary_hover": "#7c3aed",
+    "text_primary": "#ffffff",
+    "text_secondary": "#a1a1aa",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "neon_glow": "rgba(217, 70, 239, 0.4)",
+    "pvz_green": "#22c55e"
+  },
+  "typography": {
+    "headings": {
+      "fontFamily": "'Outfit', sans-serif",
+      "weights": ["600", "800", "900"],
+      "usage": "Bold, uppercase or title case, tight tracking for large sizes (text-5xl to text-7xl for hero)."
+    },
+    "body": {
+      "fontFamily": "'IBM Plex Sans', sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Clean and legible for guides, rules, and descriptions."
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-6",
+    "section_padding": "py-24 md:py-32",
+    "bento_grid": "Grid layout for 'Modalidades'. The active BoxPvP PvZ mode spans larger (col-span-full md:col-span-2), while 'Próximamente' cards take col-span-1.",
+    "border_radius": "rounded-2xl for cards, rounded-full for pills/buttons"
+  },
+  "surfaces_and_micro_themes": {
+    "navbar": "Glassmorphism: bg-black/50 backdrop-blur-xl border-b border-white/10. Must be sticky.",
+    "cards": "Dark surface (bg-zinc-950) with 1px border-white/10. On hover, the border should glow with the brand color (border-fuchsia-500/50 shadow-[0_0_20px_rgba(217,70,239,0.2)]).",
+    "pvz_card": "Special treatment for PvZ card: subtle gradient overlay mixing fuchsia and toxic green (e.g., bg-gradient-to-br from-zinc-950 via-zinc-900 to-green-950/20) with a fuchsia/green glow on hover.",
+    "buttons": "Primary buttons: bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-bold with a subtle neon drop-shadow. Secondary/Outline: bg-transparent border-2 border-fuchsia-600/50 text-fuchsia-400 hover:bg-fuchsia-600/10."
+  },
+  "animations_and_interactions": {
+    "entry": "Framer motion staggered fade-in-up for all sections and grid items (initial: opacity 0, y: 20 -> animate: opacity 1, y: 0).",
+    "hover": "Cards lift up slightly (-translate-y-1) and borders glow. Buttons scale up (scale: 1.05).",
+    "parallax": "Subtle parallax on background elements or floating shapes behind the hero section.",
+    "copy_ip": "The IP block must have a click-to-copy interaction. When clicked, change text to '¡Copiado!' and icon to a checkmark temporarily, with a green/fuchsia flash."
+  },
+  "media_and_assets": {
+    "images": [
+      {
+        "url": "https://customer-assets.emergentagent.com/job_663fc127-e15f-4ebe-8301-9aca4f29ff71/artifacts/8y8ukcvm_image.png",
+        "description": "MineLow Official Logo (Vibrant magenta/purple 3D text)",
+        "category": "hero_logo, navbar_logo"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1771875802948-0d0f3424fe6d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkYXJrJTIwYWJzdHJhY3QlMjBuZW9uJTIwcHVycGxlfGVufDB8fHx8MTc3ODQ1MDIxMXww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract neon lights for Hero Background",
+        "category": "hero_background"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762278804772-6f5bb8eea759?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHxkYXJrJTIwYWJzdHJhY3QlMjBuZW9uJTIwcHVycGxlfGVufDB8fHx8MTc3ODQ1MDIxMXww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract purple glowing lines for PvZ Card Background",
+        "category": "card_background"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1776491257987-3fcb80a853bc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkYXJrJTIwYWJzdHJhY3QlMjBuZW9uJTIwcHVycGxlfGVufDB8fHx8MTc3ODQ1MDIxMXww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract streaks for Discord Community CTA Section",
+        "category": "discord_background"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "usage": "Use Gamepad2, Swords, Skull, Monitor, Smartphone, Server, Copy, Check, Shield, Book for various UI elements."
+    }
+  },
+  "content_structure": {
+    "navbar": "Links: Inicio, Modalidades, Guías, Comunidad. IP badge.",
+    "hero": "Display the provided logo image prominently with floating animation. Headline: 'El mejor servidor de Minecraft'. Subtitle: 'Java & Bedrock'. IP Box showing 'minelow.us' (Click to copy). Mention Port: 19132 for Bedrock.",
+    "modalidades": "Grid. Card 1 (Large): 'BoxPvP (Temática PvZ)' - Highlight this is currently active. Card 2 & 3 (Small, Locked): 'Próximamente' - mysterious styling.",
+    "guias": "Use Shadcn Tabs. Tab 1: 'Java' (Instructions to join via Java). Tab 2: 'Bedrock' (Instructions to join via Bedrock, emphasize Port 19132). Tab 3: 'Reglas' (Basic server rules).",
+    "comunidad": "Large CTA for Discord. 'Únete a nuestra comunidad'. Link: https://dsc.gg/minelow (fallback: https://discord.gg/QmxVDpBa4e).",
+    "footer": "Copyright MineLow, social links."
+  },
+  "instructions_to_main_agent": [
+    "Use framer-motion extensively for scroll reveals and hover effects. It's a gaming site; motion is key.",
+    "Implement the copy-to-clipboard functionality for the IP address.",
+    "Use standard Tailwind CSS and custom React components (use .js or .jsx, not TS).",
+    "Do NOT use placeholder images. Use only the provided images in the media_and_assets section.",
+    "Ensure high contrast: text should be bright against the dark backgrounds. Use the neon colors for accents and glows.",
+    "Apply `data-testid` to all interactive elements."
+  ]
+}
