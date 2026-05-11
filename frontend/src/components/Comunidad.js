@@ -1,9 +1,8 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { MessagesSquare, Users, Bell, ExternalLink } from "lucide-react";
+import { MessagesSquare, ArrowRight, Users, Gamepad2, Headset, Server } from "lucide-react";
 
-const DISCORD_BG =
-  "https://images.unsplash.com/photo-1776491257987-3fcb80a853bc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkYXJrJTIwYWJzdHJhY3QlMjBuZW9uJTIwcHVycGxlfGVufDB8fHx8MTc3ODQ1MDIxMXww&ixlib=rb-4.1.0&q=85";
+const DISCORD_URL = "https://discord.gg/QmxVDpBa4e";
 
 export default function Comunidad() {
   return (
@@ -14,123 +13,96 @@ export default function Comunidad() {
     >
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.7 }}
-          className="relative overflow-hidden rounded-[2rem] border border-fuchsia-500/30 bg-zinc-950"
+          transition={{ duration: 0.6 }}
+          className="text-center max-w-3xl mx-auto"
         >
-          <div
-            className="absolute inset-0 opacity-40"
-            style={{
-              backgroundImage: `url(${DISCORD_BG})`,
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-            }}
-          />
-          <div className="absolute inset-0 bg-gradient-to-br from-black/85 via-black/70 to-fuchsia-950/40" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(217,70,239,0.35),transparent_55%)]" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 px-3 py-1 text-[11px] uppercase tracking-[0.25em] text-fuchsia-200">
+            · Comunidad ·
+          </div>
+          <h2 className="font-display mt-5 text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1]">
+            Más que un servidor, una{" "}
+            <span className="bg-gradient-to-r from-fuchsia-400 to-pink-400 bg-clip-text text-transparent italic">
+              familia
+            </span>
+          </h2>
+          <p className="mt-6 text-zinc-300 text-lg leading-relaxed">
+            Un staff cercano, eventos constantes, torneos y una comunidad hispana que crece cada día. Únete al Discord para enterarte de todo.
+          </p>
 
-          <div className="relative grid lg:grid-cols-[1.4fr_1fr] gap-10 p-10 md:p-14">
-            <div>
-              <span className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/40 bg-fuchsia-500/15 px-3 py-1 text-[11px] uppercase tracking-widest text-fuchsia-200">
-                <MessagesSquare size={12} /> Comunidad
-              </span>
-              <h2 className="font-display mt-4 text-4xl md:text-5xl lg:text-6xl font-black leading-[1] tracking-tight">
-                Únete a nuestro{" "}
-                <span className="bg-gradient-to-r from-fuchsia-400 via-pink-400 to-violet-400 bg-clip-text text-transparent">
-                  Discord
-                </span>
-                .
-              </h2>
-              <p className="mt-5 text-zinc-300 text-lg max-w-xl leading-relaxed">
-                Conoce a otros jugadores, entérate de eventos, sorteos y nuevas modalidades antes que nadie. La comunidad de MineLow te espera.
-              </p>
-
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a
-                  href="https://dsc.gg/minelow"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full bg-fuchsia-600 hover:bg-fuchsia-500 px-7 py-4 text-base font-bold text-white shadow-neon transition-transform hover:scale-[1.03]"
-                  data-testid="discord-primary-cta"
-                >
-                  <MessagesSquare size={18} />
-                  Entrar al Discord
-                  <ExternalLink
-                    size={16}
-                    className="opacity-70 group-hover:translate-x-0.5 transition"
-                  />
-                </a>
-                <a
-                  href="https://discord.gg/QmxVDpBa4e"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border-2 border-fuchsia-500/40 bg-white/5 hover:bg-white/10 hover:border-fuchsia-400 px-7 py-4 text-base font-semibold text-fuchsia-200 transition"
-                  data-testid="discord-secondary-cta"
-                >
-                  Invite directo
-                </a>
-              </div>
-
-              <div className="mt-8 flex items-center gap-5 text-sm text-zinc-400">
-                <div className="flex -space-x-2">
-                  {["#d946ef", "#8b5cf6", "#ec4899", "#a855f7"].map((c, i) => (
-                    <span
-                      key={i}
-                      className="w-7 h-7 rounded-full border-2 border-black"
-                      style={{ background: c }}
-                    />
-                  ))}
-                </div>
-                Comunidad activa diariamente
-              </div>
-            </div>
-
-            <div className="grid grid-cols-2 gap-4 content-start">
-              {[
-                {
-                  icon: Users,
-                  k: "Comunidad",
-                  v: "Jugadores activos cada día compartiendo partidas y consejos.",
-                },
-                {
-                  icon: Bell,
-                  k: "Anuncios",
-                  v: "Notificaciones de mantenimientos, eventos y nuevas modalidades.",
-                },
-                {
-                  icon: MessagesSquare,
-                  k: "Soporte",
-                  v: "Equipo de staff disponible para resolver tus dudas.",
-                },
-                {
-                  icon: ExternalLink,
-                  k: "Eventos",
-                  v: "Sorteos, torneos PvP y recompensas exclusivas para miembros.",
-                },
-              ].map((f) => {
-                const Icon = f.icon;
-                return (
-                  <motion.div
-                    key={f.k}
-                    initial={{ opacity: 0, y: 16 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.5 }}
-                    className="rounded-2xl border border-white/10 bg-black/40 backdrop-blur p-5 hover:border-fuchsia-500/40 hover:bg-black/60 transition"
-                  >
-                    <Icon size={20} className="text-fuchsia-300" />
-                    <div className="mt-3 font-semibold text-white">{f.k}</div>
-                    <div className="text-xs text-zinc-400 mt-1 leading-relaxed">
-                      {f.v}
-                    </div>
-                  </motion.div>
-                );
-              })}
-            </div>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={DISCORD_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 px-7 py-4 text-base font-bold text-white shadow-neon transition-transform hover:scale-[1.03]"
+              data-testid="comunidad-discord-cta"
+            >
+              <MessagesSquare size={18} />
+              Únete ahora
+              <ArrowRight size={16} className="opacity-70 group-hover:translate-x-1 transition" />
+            </a>
+            <span className="font-mono text-sm text-zinc-400">
+              minelow.us:19132
+            </span>
           </div>
         </motion.div>
+
+        <div className="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-5">
+          {[
+            {
+              icon: Users,
+              k: "Comunidad activa",
+              v: "Jugadores en Discord",
+              color: "from-fuchsia-500 to-pink-500",
+            },
+            {
+              icon: Gamepad2,
+              k: "PvZ + más",
+              v: "Modalidades exclusivas",
+              color: "from-violet-500 to-fuchsia-500",
+            },
+            {
+              icon: Headset,
+              k: "24/7",
+              v: "Staff y soporte",
+              color: "from-pink-500 to-rose-500",
+            },
+            {
+              icon: Server,
+              k: "Bedrock",
+              v: "Servidor optimizado",
+              color: "from-violet-500 to-indigo-500",
+            },
+          ].map((f, i) => {
+            const Icon = f.icon;
+            return (
+              <motion.div
+                key={f.k}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.08 }}
+                whileHover={{ y: -4 }}
+                className="relative overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/70 hover:border-fuchsia-500/40 transition p-6"
+                data-testid={`comunidad-stat-${i}`}
+              >
+                <div className="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-fuchsia-500/10 blur-2xl" />
+                <div
+                  className={`relative w-11 h-11 rounded-xl bg-gradient-to-br ${f.color} flex items-center justify-center shadow-neon-sm`}
+                >
+                  <Icon size={20} className="text-white" />
+                </div>
+                <div className="mt-5 font-display text-2xl font-extrabold text-white">
+                  {f.k}
+                </div>
+                <div className="text-sm text-zinc-400 mt-1">{f.v}</div>
+              </motion.div>
+            );
+          })}
+        </div>
       </div>
     </section>
   );

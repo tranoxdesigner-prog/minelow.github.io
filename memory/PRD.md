@@ -17,6 +17,17 @@
 - IP: `minelow.us` · Puerto Bedrock: `19132` · Compatible Java + Bedrock.
 - Estética: colores del logo (magenta/fucsia, violeta eléctrico, negro profundo, blanco).
 
+## Update (Jan 2026 — rediseño)
+- **Todos los enlaces de Discord** ahora apuntan a `https://discord.gg/QmxVDpBa4e` (eliminado dsc.gg/minelow).
+- **Layout rediseñado** estilo `minelow-nexus.preview.emergentagent.com`: hero centrado, logo arriba, headline "La aventura te **espera**" con palabra en gradiente fucsia.
+- IP en formato pill: `minelow.us:19132` + botón **Copiar IP** + botón **Unirse al Discord** al lado.
+- **Marquee** infinito "MINELOW · MINELOW · ÚNETE AHORA" debajo del hero.
+- Nuevas secciones añadidas: **FAQ** (acordeón con 6 preguntas) y **Tienda** (banner "próximamente" con grid de tipos de productos: Rangos VIP, Cosméticos, Cofres, Bundles).
+- **Guías** rediseñadas como dos cards en grid: "Cómo conectarte al servidor" + "Únete al Discord", cada una con pasos numerados.
+- **Comunidad** ahora con grid de 4 stat cards (Comunidad activa · PvZ + más · 24/7 · Bedrock).
+- Navbar incluye nuevos links: FAQ y Tienda.
+- Fondo con line-grid (estilo blueprint) en vez de dot-grid puro.
+
 ## What's been implemented (Jan 2026)
 - Navbar sticky con glassmorphism, logo animado, links de anclas y CTA a Discord.
 - Hero con logo flotante + anillo cónico rotando, headline animado, click-to-copy de IP y Puerto Bedrock, stats row.

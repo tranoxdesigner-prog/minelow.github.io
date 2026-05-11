@@ -5,11 +5,15 @@ import { Menu, X } from "lucide-react";
 const LOGO =
   "https://customer-assets.emergentagent.com/job_663fc127-e15f-4ebe-8301-9aca4f29ff71/artifacts/8y8ukcvm_image.png";
 
+const DISCORD_URL = "https://discord.gg/QmxVDpBa4e";
+
 const LINKS = [
   { href: "#inicio", label: "Inicio" },
   { href: "#modalidades", label: "Modalidades" },
   { href: "#guias", label: "Guías" },
   { href: "#comunidad", label: "Comunidad" },
+  { href: "#faq", label: "FAQ" },
+  { href: "#tienda", label: "Tienda" },
 ];
 
 export default function Navbar() {
@@ -56,7 +60,7 @@ export default function Navbar() {
           </span>
         </a>
 
-        <nav className="hidden md:flex items-center gap-1">
+        <nav className="hidden lg:flex items-center gap-1">
           {LINKS.map((l) => (
             <a
               key={l.href}
@@ -70,22 +74,22 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-3">
           <a
-            href="https://dsc.gg/minelow"
+            href={DISCORD_URL}
             target="_blank"
             rel="noreferrer"
             className="relative inline-flex items-center gap-2 rounded-full bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-semibold px-5 py-2.5 text-sm transition shadow-neon-sm"
             data-testid="navbar-discord-cta"
           >
             <span className="absolute inset-0 rounded-full bg-fuchsia-500/40 blur-lg -z-0" />
-            <span className="relative">Únete al Discord</span>
+            <span className="relative">Unirse al Discord</span>
           </a>
         </div>
 
         <button
           onClick={() => setOpen((v) => !v)}
-          className="md:hidden p-2 rounded-lg border border-white/10 bg-white/5"
+          className="lg:hidden p-2 rounded-lg border border-white/10 bg-white/5"
           data-testid="navbar-menu-toggle"
           aria-label="Abrir menú"
         >
@@ -99,7 +103,7 @@ export default function Navbar() {
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            className="md:hidden overflow-hidden border-t border-white/10 bg-black/90 backdrop-blur-xl"
+            className="lg:hidden overflow-hidden border-t border-white/10 bg-black/90 backdrop-blur-xl"
           >
             <div className="px-6 py-4 flex flex-col gap-1">
               {LINKS.map((l) => (
@@ -114,13 +118,13 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="https://dsc.gg/minelow"
+                href={DISCORD_URL}
                 target="_blank"
                 rel="noreferrer"
                 className="mt-2 inline-flex justify-center items-center rounded-full bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-semibold px-5 py-3 text-sm"
                 data-testid="mobile-discord-cta"
               >
-                Únete al Discord
+                Unirse al Discord
               </a>
             </div>
           </motion.div>

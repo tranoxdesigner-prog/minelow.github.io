@@ -4,6 +4,8 @@ import { MessagesSquare, Server, Heart } from "lucide-react";
 const LOGO =
   "https://customer-assets.emergentagent.com/job_663fc127-e15f-4ebe-8301-9aca4f29ff71/artifacts/8y8ukcvm_image.png";
 
+const DISCORD_URL = "https://discord.gg/QmxVDpBa4e";
+
 export default function Footer() {
   return (
     <footer
@@ -26,7 +28,7 @@ export default function Footer() {
             </div>
           </div>
           <p className="mt-4 text-sm text-zinc-400 max-w-sm leading-relaxed">
-            Servidor de Minecraft Java & Bedrock con BoxPvP temática Plants vs Zombies. Próximamente nuevas modalidades.
+            Servidor de Minecraft Java & Bedrock con BoxPvP temática Plantas vs Zombies. Próximamente nuevas modalidades.
           </p>
         </div>
 
@@ -35,42 +37,24 @@ export default function Footer() {
             Enlaces
           </div>
           <ul className="mt-4 space-y-2 text-sm">
-            <li>
-              <a
-                href="#inicio"
-                className="text-zinc-300 hover:text-fuchsia-300 transition"
-                data-testid="footer-link-inicio"
-              >
-                Inicio
-              </a>
-            </li>
-            <li>
-              <a
-                href="#modalidades"
-                className="text-zinc-300 hover:text-fuchsia-300 transition"
-                data-testid="footer-link-modalidades"
-              >
-                Modalidades
-              </a>
-            </li>
-            <li>
-              <a
-                href="#guias"
-                className="text-zinc-300 hover:text-fuchsia-300 transition"
-                data-testid="footer-link-guias"
-              >
-                Guías
-              </a>
-            </li>
-            <li>
-              <a
-                href="#comunidad"
-                className="text-zinc-300 hover:text-fuchsia-300 transition"
-                data-testid="footer-link-comunidad"
-              >
-                Comunidad
-              </a>
-            </li>
+            {[
+              ["#inicio", "Inicio"],
+              ["#modalidades", "Modalidades"],
+              ["#guias", "Guías"],
+              ["#comunidad", "Comunidad"],
+              ["#faq", "FAQ"],
+              ["#tienda", "Tienda"],
+            ].map(([href, label]) => (
+              <li key={href}>
+                <a
+                  href={href}
+                  className="text-zinc-300 hover:text-fuchsia-300 transition"
+                  data-testid={`footer-link-${label.toLowerCase()}`}
+                >
+                  {label}
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
 
@@ -89,14 +73,14 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://dsc.gg/minelow"
+                href={DISCORD_URL}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 text-fuchsia-300 hover:text-fuchsia-200 transition"
                 data-testid="footer-discord-link"
               >
                 <MessagesSquare size={14} />
-                dsc.gg/minelow
+                discord.gg/QmxVDpBa4e
               </a>
             </li>
           </ul>

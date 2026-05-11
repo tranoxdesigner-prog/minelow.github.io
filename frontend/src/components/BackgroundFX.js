@@ -1,5 +1,4 @@
 import React from "react";
-import { motion } from "framer-motion";
 
 export default function BackgroundFX() {
   return (
@@ -8,31 +7,22 @@ export default function BackgroundFX() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(217,70,239,0.18),_transparent_55%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_rgba(139,92,246,0.12),_transparent_55%)]" />
 
-      {/* Dot grid */}
-      <div className="absolute inset-0 bg-dot-grid opacity-40" />
+      {/* Soft line grid */}
+      <div
+        className="absolute inset-0 opacity-30"
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(217,70,239,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(217,70,239,0.08) 1px, transparent 1px)",
+          backgroundSize: "56px 56px",
+          maskImage:
+            "radial-gradient(ellipse at center, black 30%, transparent 80%)",
+          WebkitMaskImage:
+            "radial-gradient(ellipse at center, black 30%, transparent 80%)",
+        }}
+      />
 
       {/* Vignette */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_45%,_rgba(0,0,0,0.85)_100%)]" />
-
-      {/* Floating orbs */}
-      <motion.div
-        aria-hidden
-        className="absolute -top-32 -left-32 w-[480px] h-[480px] rounded-full bg-fuchsia-600/20 blur-3xl"
-        animate={{ x: [0, 40, 0], y: [0, 30, 0] }}
-        transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        aria-hidden
-        className="absolute top-1/3 -right-40 w-[520px] h-[520px] rounded-full bg-violet-600/15 blur-3xl"
-        animate={{ x: [0, -50, 0], y: [0, -20, 0] }}
-        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        aria-hidden
-        className="absolute bottom-0 left-1/3 w-[420px] h-[420px] rounded-full bg-pink-500/15 blur-3xl"
-        animate={{ x: [0, 30, 0], y: [0, -40, 0] }}
-        transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
-      />
 
       {/* Subtle grain */}
       <div
